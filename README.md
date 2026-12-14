@@ -1,6 +1,6 @@
-# PS4: Does Selling Options Pay?
+# Does Selling Options Pay?
 
-*CHEME 5660 · Cornell University · Fall 2026 · Advanced track · Julia*
+*Cornell CHEME 5660, Problem Set 4 · Fall 2026 · Advanced track · Julia*
 
 A backtest of premium-selling strategies on 174 real one-month option trades (April–September 2026). Four structures are compared: short straddle, short strangle, protected strangle and iron condor. For each one, the probability of profit implied by market prices is checked against the realized win rate, returns on capital are measured, and the results are benchmarked against cash, SPY and simply holding the stock.
 
