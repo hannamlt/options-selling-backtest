@@ -1,0 +1,10 @@
+structure,part,part_structure,trades,avg_profit,won,pop_market
+"short_strangle","Whole structure","short_strangle","174","1.1778793103448273","0.7298850574712644","0.6722793103448276"
+"short_strangle","Put side","short_put","174","4.278545977011494","0.9080459770114943","0.7834218390804601"
+"short_strangle","Call side","short_call","174","-3.1006666666666662","0.7758620689655172","0.8098902298850578"
+"protected_strangle","Whole structure","protected_strangle","174","3.2921954022988507","0.7068965517241379","0.6492741379310345"
+"protected_strangle","Put side","short_put","174","4.278545977011494","0.9080459770114943","0.7834218390804601"
+"protected_strangle","Call side","call_credit_spread","174","-0.9863505747126426","0.7471264367816092","0.797576436781609"
+"iron_condor","Whole structure","iron_condor","174","1.600563218390805","0.6896551724137931","0.6171833333333332"
+"iron_condor","Put side","put_credit_spread","174","2.586913793103448","0.8850574712643678","0.7646931034482757"
+"iron_condor","Call side","call_credit_spread","174","-0.9863505747126426","0.7471264367816092","0.797576436781609"

@@ -1,0 +1,4 @@
+benchmark,trades,avg_return,median_return
+"Cash at the risk-free rate (same days)","174","0.0029489151314753595","0.0028843835616438355"
+"SPY, bought and held (same days)","174","0.019049633665901684","0.01707202256171092"
+"The stock itself, bought and held (same days)","174","0.046356203920705344","0.01796743393669531"
